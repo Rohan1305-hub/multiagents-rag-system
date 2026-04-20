@@ -1,0 +1,13 @@
+python-dotenv
+requests
+beautifulsoup4
+pypdf
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+faiss-cpu
+pytest
+huggingface_hub
+streamlit
